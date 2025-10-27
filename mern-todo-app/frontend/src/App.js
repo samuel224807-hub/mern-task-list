@@ -71,8 +71,8 @@ function App() {
     <div className="App">
       <div className="container">
         <header className="app-header">
-          <h1>MERN Todo App</h1>
-          <p>Manage your tasks efficiently</p>
+          <h1>Task List</h1>
+          <p>Organize and track your daily tasks</p>
         </header>
 
         {error && (
